@@ -9,7 +9,7 @@ expect_used = "deny"
 panic = "deny"
 
 [workspace.dependencies]
-soroban-sdk = "29.0.1"
+soroban-sdk = "30.0.0"
 
 [profile.release]
 opt-level = "z"
